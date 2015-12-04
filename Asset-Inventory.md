@@ -5,6 +5,9 @@
 5. Consent Receipt: MVCR v.07 Specification Draft
 6. Guide 2: Install API Button 
 7. Short video-What is consent receipt? 
+8. CONTRIBUTING 
+9. LICENSE
+10. README
 
 
 ----
