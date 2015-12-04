@@ -1,4 +1,11 @@
-1. Project Page: Front Page, Nav Bar, Link to Kantara, Link to Consent Receipt Blog, Link to Developer Guides
+1. Project Page: 
+-Front Page 
+-Nav Bar
+-Footer
+-Link to Kantara
+-Link to Consent Receipt Blog
+-Link to Developer Guides
+
 2. Guide 1: Install API
 3. Consent Receipts for Website Logins
 4. Feed Back
