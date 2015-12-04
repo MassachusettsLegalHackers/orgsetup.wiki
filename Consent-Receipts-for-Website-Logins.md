@@ -1,0 +1,3 @@
+Consent Receipts for Website Logins
+
+The most common requirement for consent receipts on the Internet are for website login’s.   The consent receipt is rapidly becoming a tool to provide transparency over personal data sharing and consent.   The laws are changing to required better consent transparency because people want to understand  how their personal data is used and what they are consenting to.
