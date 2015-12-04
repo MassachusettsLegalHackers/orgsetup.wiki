@@ -1,10 +1,10 @@
 1. Project Page
-* Front Page 
-* Nav Bar 
-* Footer
-* Link to Kantara 
-* Link to Consent Receipt Blog 
-* Link to Developer Guides
+Item 1 Front Page 
+Item 2 Nav Bar 
+Item 3 Footer
+Item 4 Link to Kantara 
+Item 5 Link to Consent Receipt Blog 
+Item 6 Link to Developer Guides
 
 2. Guide 
 ** I: Install API **
