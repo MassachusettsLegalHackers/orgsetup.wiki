@@ -10,12 +10,13 @@
 ----
 Names of missing Worldpress files (gone since the the URL was de-linked):
 
-What is a Consent Receipt?
-Develop Consent Receipt’s
-expand child menu
-Consent Receipts for Website Logins
-Guide to Install for your Website
-Feed Back
-Consent Receipt: MVCR v.07 Specifcation Draft
-Consent Blog & Papers
-About Consent Receipt’s
+What is a Consent Receipt?   
+Develop Consent Receipt’s    
+expand child menu   
+Consent Receipts for Website Logins    
+Guide to Install for your Website    
+Feed Back    
+Consent Receipt: MVCR v.07 Specifcation Draft    
+Consent Blog & Papers   
+About Consent Receipt’s     
+  
