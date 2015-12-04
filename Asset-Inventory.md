@@ -6,11 +6,13 @@
 -Link to Consent Receipt Blog
 -Link to Developer Guides
 
-2. Guide 1: Install API
+2. Guide 
+#1: Install API
+#2: Guide 2: Install API Button 
 3. Consent Receipts for Website Logins
-4. Feed Back
+4. Feed Back, Form 
 5. Consent Receipt: MVCR v.07 Specification Draft
-6. Guide 2: Install API Button 
+
 7. Short video-What is consent receipt? 
 8. CONTRIBUTING 
 9. LICENSE
