@@ -5,3 +5,17 @@
 5. Feed Back
 6. Consent Receipt: MVCR v.07 Specification Draft
 7. Guide 2: Install API Button 
+
+
+----
+Names of missing Worldpress files (gone since the the URL was de-linked):
+
+What is a Consent Receipt?
+Develop Consent Receipt’s
+expand child menu
+Consent Receipts for Website Logins
+Guide to Install for your Website
+Feed Back
+Consent Receipt: MVCR v.07 Specifcation Draft
+Consent Blog & Papers
+About Consent Receipt’s
