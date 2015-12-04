@@ -5,7 +5,7 @@
 5. Feed Back
 6. Consent Receipt: MVCR v.07 Specification Draft
 7. Guide 2: Install API Button 
-8. Video 
+8. Short video-What is consent receipt? 
 
 
 ----
