@@ -1,7 +1,6 @@
 Set Up API on Project Heroku Server Guide 1:
 
-
-Action: Deploy client and server side code base and web server into Heroku:
+Deploy client and server side code base and web server into Heroku:
 
 1. Install Git command line: download the dmg file from  
 	http://git-scm.com/download/mac
@@ -52,5 +51,4 @@ which can be pointed to DNS reolver ( Mark Lizar is contact of this)
 <img width="634" alt="screen shot 2015-12-07 at 1 41 02 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636019/f1e17c08-9ce7-11e5-8cc5-0db24f68d72d.png">
 
 13. Create a Consent receipt to test that deployment is working at:
-
 https://boiling-caverns-7193.herokuapp.com
