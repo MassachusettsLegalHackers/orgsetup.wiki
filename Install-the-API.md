@@ -1,6 +1,5 @@
 Set Up API on Project Heroku Server Guide 1:
 
-<img width="619" alt="screen shot 2015-12-07 at 1 31 57 pm" src="https://cloud.githubusercontent.com/assets/8837791/11635767/b664ea3a-9ce6-11e5-8554-0429bb098b6d.png">
 
 Action: Deploy client and server side code base and web server into Heroku:
 
