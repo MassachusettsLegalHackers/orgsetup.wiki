@@ -1,5 +1,3 @@
-Set Up API on Project Heroku Server Guide 1:
-
 Deploy client and server side code base and web server into Heroku:
 
 1.) Deploy Git command line: download the dmg file from  
