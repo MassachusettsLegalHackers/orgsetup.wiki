@@ -2,11 +2,9 @@ Set Up API on Project Heroku Server Guide 1:
 
 Deploy client and server side code base and web server into Heroku:
 
-1.) Install Git command line: download the dmg file from  
+1.) Deploy Git command line: download the dmg file from  
 	http://git-scm.com/download/mac
-<img width="619" alt="screen shot 2015-12-07 at 1 31 57 pm" src="https://cloud.githubusercontent.com/assets/8837791/11635767/b664ea3a-9ce6-11e5-8554-0429bb098b6d.png">
 
-       
 2.) Get the client and server side code onto your local machine’s working directory of your choice  from the Kantara GitHub Repository folder: CISWG
 	https://github.com/KantaraInitiative/CISWG 	
 
