@@ -10,3 +10,4 @@ Kantara Initiative:
 https://github.com/KantaraInitiative/CISWG/tree/master/ConsetReceipt
 https://kantarainitiative.org/signup/?selectedGroup=3
 http://kantarainitiative.org/beta-signup/ 
+
