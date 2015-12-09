@@ -3,10 +3,10 @@ www.openconsent.net
 Source code can be found here: http://massachusettslegalhackers.github.io/orgsetup
 
 **Item 2: Set Up API on Project Heroku Server**
-https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Consent-Receipt-to-Heroku:-Web-Server-Deployment-Guide-1
+https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Better-Guide-to-Install-API
 
 **Item 3: Better Guide to Install API**
-https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Consent-Receipt-to-Heroku:-Web-Server-Deployment-Guide-1
+https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Better-Guide-to-Install-API
 
 **Item 4: What is a Consent Receipt Video**
 www.openconsent.net placeholder at: http://youtu.be/R-Li4XUwC20
