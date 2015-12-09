@@ -29,7 +29,8 @@ var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 6. In the example demo, browse to
 Storewell.us/CRClient/ClientToCR.html
 
-<img width="556" alt="screen shot 2015-12-09 at 12 27 36 am" src="https://cloud.githubusercontent.com/assets/8837791/11678813/2bc32d04-9e19-11e5-8205-c007945d657c.png">
+<img width="1058" alt="screen shot 2015-12-09 at 12 26 28 am" src="https://cloud.githubusercontent.com/assets/8837791/11678928/492e73d4-9e1a-11e5-80bc-f29ec4dd89ba.png">
+
 
 7. In order to send a consent and get the receipt back, fill in the form and click the ‘Create Receipt’ button at the bottom. 
 
