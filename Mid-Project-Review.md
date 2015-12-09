@@ -17,7 +17,7 @@ http://storewell.us/CRClient/ClientToCR.html
 Code:  https://github.com/StoreWell/Website/blob/gh-pages/Item5.html
 
 **Item 6: How to Setup Button**
-https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-6:--Guide-2-How-to-Integrate-a-Client-Website-with-a-Form-Button-that-can-connect-to-the-'Consent-Receipt-Server'
+https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-6:--How-to-Setup-Button
 
 -------
 
