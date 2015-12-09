@@ -1,5 +1,6 @@
-This item can be found at: http://storewell.us/CRClient/ClientToCR.html The below content represents the initial step on this item.
+Code for third party app found here: https://github.com/StoreWell/Website/blob/gh-pages/Item5.html
 
+Demo can be found at: http://storewell.us/CRClient/ClientToCR.html 
 _____
 
 
