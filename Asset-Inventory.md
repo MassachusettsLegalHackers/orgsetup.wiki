@@ -1,4 +1,4 @@
-1.) Project Page
+ Project Page
 - [x] Front Page 
 - [x] Nav Bar 
 - [x] Footer
