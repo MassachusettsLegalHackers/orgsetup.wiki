@@ -2,7 +2,9 @@
 
 
 
-<img width="540" alt="screen shot 2015-12-07 at 1 36 16 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636007/e459e6ba-9ce7-11e5-8706-848ef0e607be.png">
+<img width="378" alt="screen shot 2015-12-07 at 1 36 21 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636009/e9371414-9ce7-11e5-9144-456a5564af01.png">
+
+
 
 2.  Open ClientToCT.html with a text editor and make changes to the title of web client form (optional step)
 
