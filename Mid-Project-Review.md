@@ -12,9 +12,9 @@ Item 4: What is a Consent Receipt Video
 www.openconsent.net
 
 Item 5: Make A Working Button
-Example of a Consent Receipt Button at a 3rd Party
+Example of a Consent Receipt Button Code
 http://storewell.us/CRClient/ClientToCR.html
 Code:  https://github.com/StoreWell/Website/blob/gh-pages/Item5.html
 
-Item 6: How to Integrate a Client Website with a Form Button that can connect to the 'Consent Receipt Server'
+Item 6: Guide 2 How to Integrate a Client Website with a Form Button that can connect to the 'Consent Receipt Server'
 https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-6:--Guide-2-How-to-Integrate-a-Client-Website-with-a-Form-Button-that-can-connect-to-the-'Consent-Receipt-Server'
