@@ -2,17 +2,17 @@
 
 
 
-<img width="378" alt="screen shot 2015-12-07 at 1 36 21 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636009/e9371414-9ce7-11e5-9144-456a5564af01.png">
-
+<img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678780/e6cfe5ca-9e18-11e5-9114-e35d6a4ecd66.png">
 
 
 2.  Open ClientToCT.html with a text editor and make changes to the title of web client form (optional step)
 
 
+<img width="1080" alt="screen shot 2015-12-09 at 1 07 09 am" src="https://cloud.githubusercontent.com/assets/8837791/11678787/f52092d2-9e18-11e5-8cc8-814dbc87c8ee.png">
 
 3. Go to orgsetup/CRClient/, open js folder, then open main.js with text editor of your choice
 
-
+<img width="739" alt="screen shot 2015-12-09 at 1 12 42 am" src="https://cloud.githubusercontent.com/assets/8837791/11678796/07166642-9e19-11e5-9fed-58b78eeee020.png">
 
 4. At the top of main.js file change the HOST point to the Consent Server API service location provided (this is subject to Project Owner)
 
@@ -20,10 +20,7 @@ In the client app demo ‘Client App’ is edited to point to the currently runn
 
 var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 
-
-
-
-
+<img width="586" alt="screen shot 2015-12-09 at 1 18 07 am" src="https://cloud.githubusercontent.com/assets/8837791/11678806/208c5a14-9e19-11e5-8d3a-471141ca91df.png">
 
 
 
@@ -35,9 +32,11 @@ var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 Storewell.us/CRClient/ClientToCR.html
 
 
+<img width="556" alt="screen shot 2015-12-09 at 12 27 36 am" src="https://cloud.githubusercontent.com/assets/8837791/11678813/2bc32d04-9e19-11e5-8205-c007945d657c.png">
 
 7. In order to send a consent and get the receipt back, fill in the form and click the ‘Create Receipt’ button at the bottom. 
 
 On the right hand side of the form, the returned receipt content will be displayed. Click ‘Download Receipt’ to receive a file with a unique alphanumeric string as your receipt. 
 
+<img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678815/3403bf24-9e19-11e5-8751-fc507a45cd82.png">
 
