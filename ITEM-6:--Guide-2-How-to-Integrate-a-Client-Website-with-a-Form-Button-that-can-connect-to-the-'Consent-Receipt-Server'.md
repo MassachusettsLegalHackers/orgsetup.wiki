@@ -26,6 +26,8 @@ var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 
  As an example, this demo Client app has been uploded onto Storewell.us website’s GitHub repo (example 3rd party client) and is linked to the domain name via GoDaddy. 
 
+<img width="556" alt="screen shot 2015-12-09 at 12 27 36 am" src="https://cloud.githubusercontent.com/assets/8837791/11678813/2bc32d04-9e19-11e5-8205-c007945d657c.png">
+
 6. In the example demo, browse to
 Storewell.us/CRClient/ClientToCR.html
 
