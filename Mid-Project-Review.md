@@ -9,7 +9,7 @@ https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Consent-Recei
 https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Consent-Receipt-to-Heroku:-Web-Server-Deployment-Guide-1
 
 **Item 4: What is a Consent Receipt Video**
-www.openconsent.net
+www.openconsent.net placeholder at: http://youtu.be/R-Li4XUwC20
 
 **Item 5: Make A Working Button**
 Example of a Consent Receipt Button Code
