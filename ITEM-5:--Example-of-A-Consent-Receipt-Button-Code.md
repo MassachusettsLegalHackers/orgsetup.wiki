@@ -1,3 +1,8 @@
+This item can be found at: http://storewell.us/CRClient/ClientToCR.html The below content represents the initial step on this item.
+
+_____
+
+
 HTML form example version of Consent Receipt Button: http://storewell.us/Item5.html
 
 Code to build the button:
@@ -500,4 +505,3 @@ Code to build the button:
         <script src="js/main.js"></script>
     </body>
 </html>
-
