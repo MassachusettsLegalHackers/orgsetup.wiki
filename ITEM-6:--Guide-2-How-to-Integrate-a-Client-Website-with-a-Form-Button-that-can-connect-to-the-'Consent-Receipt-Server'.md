@@ -38,5 +38,5 @@ Storewell.us/CRClient/ClientToCR.html
 
 On the right hand side of the form, the returned receipt content will be displayed. Click ‘Download Receipt’ to receive a file with a unique alphanumeric string as your receipt. 
 
-<img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678815/3403bf24-9e19-11e5-8751-fc507a45cd82.png">
+<<img width="556" alt="screen shot 2015-12-09 at 12 27 36 am" src="https://cloud.githubusercontent.com/assets/8837791/11678813/2bc32d04-9e19-11e5-8205-c007945d657c.png">
 
