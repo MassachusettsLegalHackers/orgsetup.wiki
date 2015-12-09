@@ -1,5 +1,6 @@
 1. Go to https://github.com/MassachusettsLegalHackers/orgsetup and Download Zip to get a copy of CRClient foder ((upon approval of the Product Owner,  all code and resources for the Client Website app and the “Consent Receipt Server App” that is currently being hosted in Heroku, will be archived to the Product Owners prefered GitHub repository))
 
+<img width="619" alt="screen shot 2015-12-07 at 1 31 57 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636002/dc4457ee-9ce7-11e5-9e92-deffa1e41d1f.png">
 
 
 2.  Open ClientToCT.html with a text editor and make changes to the title of web client form (optional step)
