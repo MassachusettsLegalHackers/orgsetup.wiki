@@ -1,11 +1,10 @@
 1. Go to https://github.com/MassachusettsLegalHackers/orgsetup and Download Zip to get a copy of CRClient foder ((upon approval of the Product Owner,  all code and resources for the Client Website app and the “Consent Receipt Server App” that is currently being hosted in Heroku, will be archived to the Product Owners prefered GitHub repository))
 
 
-
 <img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678780/e6cfe5ca-9e18-11e5-9114-e35d6a4ecd66.png">
 
 
-2.  Open ClientToCT.html with a text editor and make changes to the title of web client form (optional step)
+2. Open ClientToCT.html with a text editor and make changes to the title of web client form (optional step)
 
 
 <img width="1080" alt="screen shot 2015-12-09 at 1 07 09 am" src="https://cloud.githubusercontent.com/assets/8837791/11678787/f52092d2-9e18-11e5-8cc8-814dbc87c8ee.png">
@@ -23,14 +22,12 @@ var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 <img width="586" alt="screen shot 2015-12-09 at 1 18 07 am" src="https://cloud.githubusercontent.com/assets/8837791/11678806/208c5a14-9e19-11e5-8d3a-471141ca91df.png">
 
 
-
 5. Upload the entire folder CRClient to the home or root directory of your web server maintained by a hosting company such as GoDaddy. If your website is wwww.MYWEBSITE.com , you’ll be able to view the consent receipt request form at www.MYWEBSITE.com/CRClient/ClientToCR.html,  if CRClient folder is uploaded at the root of your website. 
 
  As an example, this demo Client app has been uploded onto Storewell.us website’s GitHub repo (example 3rd party client) and is linked to the domain name via GoDaddy. 
 
 6. In the example demo, browse to
 Storewell.us/CRClient/ClientToCR.html
-
 
 <img width="556" alt="screen shot 2015-12-09 at 12 27 36 am" src="https://cloud.githubusercontent.com/assets/8837791/11678813/2bc32d04-9e19-11e5-8205-c007945d657c.png">
 
