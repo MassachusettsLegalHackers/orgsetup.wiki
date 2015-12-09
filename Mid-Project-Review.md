@@ -9,7 +9,7 @@ Item 3: Consent Receipt to Heroku: Web Server Deployment Guide 1
 https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-3:-Consent-Receipt-to-Heroku:-Web-Server-Deployment-Guide-1
 
 Item 4: What is a Consent Receipt Video
-Video (coming soon) at openconsent.net
+www.openconsent.net
 
 Item 5: Make A Working Button
 Example of a Consent Receipt Button at a 3rd Party
