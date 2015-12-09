@@ -3,8 +3,7 @@ Deploy client and server side code base and web server into Heroku:
 1.) Deploy Git command line: download the dmg file from  
 	http://git-scm.com/download/mac
 
-2.) Get the client and server side code onto your local machine’s working directory of your choice  from the Kantara GitHub Repository folder: CISWG
-	https://github.com/KantaraInitiative/CISWG 	
+2.) Get the client and server side code onto your local machine’s working directory of your choice  from the Repo of Project Owners Choice	
 
 <img width="619" alt="screen shot 2015-12-07 at 1 31 57 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636002/dc4457ee-9ce7-11e5-9e92-deffa1e41d1f.png">
 	
