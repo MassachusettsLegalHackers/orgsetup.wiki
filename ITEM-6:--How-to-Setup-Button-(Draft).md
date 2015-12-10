@@ -1,4 +1,4 @@
-1.) Go to https://github.com/MassachusettsLegalHackers/orgsetup and Download Zip to get a copy of CRClient foder ((upon approval of the Product Owner,  all code and resources for the Client Website app and the “Consent Receipt Server App” that is currently being hosted in Heroku, will be archived to the Product Owners prefered GitHub repository))
+1.) Go to https://github.com/OpenConsent/ConsentReceipt and Download Zip to get a copy of CRClient foder ((upon approval of the Product Owner,  all code and resources for the Client Website app and the “Consent Receipt Server App” that is currently being hosted in Heroku, will be archived to the Product Owners prefered GitHub repository))
 
 
 <img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678780/e6cfe5ca-9e18-11e5-9114-e35d6a4ecd66.png">
