@@ -15,9 +15,9 @@
 
 4.) At the top of main.js file change the HOST point to the Consent Server API service location provided (this is subject to Project Owner)
 
-In the client app demo ‘Client App’ is edited to point to the currently running service on Heroku:
+In the client app demo is edited to point to the currently running service on Heroku:
 
-var HOST = "https://boiling-caverns-7193.herokuapp.com/api";
+For example we used this: HOST = "https://boiling-caverns-7193.herokuapp.com/api";
 
 <img width="586" alt="screen shot 2015-12-09 at 1 18 07 am" src="https://cloud.githubusercontent.com/assets/8837791/11678806/208c5a14-9e19-11e5-8d3a-471141ca91df.png">
 
