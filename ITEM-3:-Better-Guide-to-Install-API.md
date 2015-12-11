@@ -35,10 +35,8 @@ https://toolbelt.heroku.com/
 
 <img width="653" alt="screen shot 2015-12-07 at 1 40 52 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636014/ee99a8a4-9ce7-11e5-96ca-8ec9a4b217f7.png">
 
-11.) Url to your App is :
-https://boiling-caverns-7193.herokuapp.com
-
-which can be pointed to DNS reolver ( Mark Lizar is contact of this)
+11.) Url to your App:
+Example: https://boiling-caverns-7193.herokuapp.com
 
 12.) Make sure at least one instance of your just deployed server is running by applying the following command:
 
